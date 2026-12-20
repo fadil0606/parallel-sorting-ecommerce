@@ -1,0 +1,6 @@
+Metode,Konfigurasi,Pengujian_1_ms,Pengujian_2_ms,Pengujian_3_ms,Pengujian_4_ms,Pengujian_5_ms,Rata_rata_ms
+Serial,1 proses,47.503,44.759,46.412,45.397,50.620,46.9382
+OpenMP,2 thread,27.904,25.676,31.768,27.464,25.377,27.6378
+OpenMP,4 thread,26.398,26.803,25.631,25.911,25.556,26.0598
+MPI,2 proses,24.312,20.079,21.934,19.734,23.160,21.8438
+MPI,4 proses,20.053,17.349,18.514,16.942,17.405,18.0526

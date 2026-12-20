@@ -1,0 +1,19 @@
+# Python virtual environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Compiled executables
+serial
+openmp
+mpi
+analysis
+check_openmp
+check_mpi
+
+# macOS
+.DS_Store
+
+# Editor
+.vscode/
